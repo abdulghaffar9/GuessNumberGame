@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess number game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-purple-400 via-pink-400 to-red-400 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white bg-opacity-80 backdrop-blur-md rounded-3xl p-8 shadow-2xl w-full max-w-md text-center">
+      <h1 class="text-3xl font-bold text-purple-700 mb-6">🎲 Guess the Number</h1>
+      
+      <input type="number" id="number" placeholder="Enter your guess"
+             class="w-full p-3 mb-4 border-2 border-purple-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+      
+      <button onclick="guessNum()"
+              class="w-full bg-purple-600 text-white font-semibold py-3 rounded-lg hover:bg-purple-700 transition duration-300">
+        Guess
+      </button>
+      
+      <h1 id="result" class="text-xl font-bold mt-6 text-purple-800"></h1>
+      <h2 id="guess" class="mt-2 text-purple-600"></h2>
+      <h2 id="random" class="mt-1 text-purple-500"></h2>
+    </div>
+  
+
+    <script src="app.js"></script>
+</body>
+</html>
